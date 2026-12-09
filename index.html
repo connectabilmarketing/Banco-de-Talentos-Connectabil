@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco de Talentos Connectabil</title>
+<meta name="claude:search" content="Landing page do Banco de Talentos Connectabil, plataforma de recrutamento contábil. Traz telas reais da plataforma, um tour em vídeo com capítulos clicáveis, a entrevista da GlórIA pelo WhatsApp num celular, acesso ilimitado, planos, formulário de contato e dúvidas frequentes. Visual branco e sofisticado com azul-marinho, verde e anéis roxos sutis.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: premium SaaS, poucas palavras, confiança silenciosa.
+   IDEA: a página é o próprio tour do produto — telas reais e o vídeo como protagonistas.
+   PICTURE: janela real do Banco de Talentos no hero; player de tour com capítulos; celular com a GlórIA.
+   COLOUR and TYPE: branco, navy #150F29, verde #07C86F só como acento, anéis roxos finos do vídeo; Plus Jakarta Sans.
+   LAYOUT: coluna centrada e arejada, seções com respiro largo, uma faixa navy no fim. */
+:root{color-scheme:light;--navy:#150F29;--ink2:#3D3754;--mute:#77728A;--green:#07C86F;--purple:#610DAB;--soft:#F7F6FA;--line:#ECEAF1;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--navy);background:#fff;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
+.pw{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--purple)}
+h1,h2{font-weight:700;letter-spacing:-.035em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(30px,3.8vw,46px)}
+h2 .dot,h1 .dot{color:var(--green)}
+.sub{color:var(--mute);font-size:17px;max-width:560px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 15px/1 inherit;font-family:inherit;white-space:nowrap;border:1px solid transparent;cursor:pointer;transition:background .25s,border-color .25s,transform .25s}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.btn:hover svg{transform:translateX(3px)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+.b-dark{background:var(--navy);color:#fff}.b-dark:hover{background:#2a2245}
+.b-green{background:var(--green);color:var(--navy)}.b-green:hover{background:#12d97c}
+.b-line{background:#fff;color:var(--navy);border-color:#DCD9E5}.b-line:hover{border-color:var(--navy)}
+.sec{padding:clamp(80px,10vw,136px) 0}
+.head{max-width:680px;margin-bottom:56px}.head h2{margin:14px 0 16px}
+.head.c{text-align:center;margin-inline:auto}.head.c .sub{margin-inline:auto}
+.rings{position:absolute;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%23610DAB' stroke-width='1'%3E%3Ccircle cx='100' cy='100' r='99' vector-effect='non-scaling-stroke'/%3E%3Ccircle cx='100' cy='100' r='72' vector-effect='non-scaling-stroke'/%3E%3Ccircle cx='100' cy='100' r='45' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat;opacity:.22}
+.rings.lt{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%23FFFFFF' stroke-width='1'%3E%3Ccircle cx='100' cy='100' r='99' vector-effect='non-scaling-stroke'/%3E%3Ccircle cx='100' cy='100' r='72' vector-effect='non-scaling-stroke'/%3E%3Ccircle cx='100' cy='100' r='45' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat;opacity:.1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);border-bottom:1px solid transparent;transition:border-color .3s}
+.hdr.s{border-color:var(--line)}
+.hdr .pw{display:flex;align-items:center;gap:28px;height:72px}
+.hdr img{height:24px;width:auto}
+.nav{display:flex;gap:30px;margin-left:auto;font-size:14.5px;font-weight:500;color:var(--mute)}
+.nav a:hover{color:var(--navy)}
+.hwa{font-size:14px;font-weight:600;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.hwa i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(7,200,111,.18)}
+.hdr .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media(max-width:1020px){.nav{display:none}.hwa{margin-left:auto}}
+@media(max-width:640px){.hdr .btn{display:none}.hdr img{height:20px}}
+</style>
+<header class="hdr" id="hdr"><div class="pw">
+<a href="#inicio" aria-label="Connectabil, início"><img src="logo-navy.png" alt="Connectabil" width="178" height="24"></a>
+<nav class="nav" aria-label="Navegação principal"><a href="#plataforma">A plataforma</a><a href="#tour">Tour</a><a href="#gloria">GlórIA</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a></nav>
+<a class="hwa" href="https://wa.me/5511961381052?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Banco%20de%20Talentos%20Connectabil." target="_blank" rel="noopener"><i></i>(11) 96138-1052</a>
+<a class="btn b-dark" href="https://wa.me/5511961381052?text=Ol%C3%A1!%20Quero%20falar%20com%20um%20especialista%20sobre%20o%20Banco%20de%20Talentos." target="_blank" rel="noopener">Fale com um especialista</a>
+</div></header>
+
+<style>
+.hero{position:relative;overflow:hidden;padding:clamp(64px,9vw,120px) 0 0;text-align:center;background:radial-gradient(70% 55% at 50% 0%,rgba(97,13,171,.06),transparent 70%)}
+.hero .rings{width:760px;height:760px;right:-300px;top:-240px}
+.hero .r2{left:-380px;top:300px;right:auto;width:620px;height:620px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);margin:20px auto 22px;max-width:900px}
+.hero h1 span{color:var(--mute);font-weight:600}
+.hero .sub{margin:0 auto;font-size:clamp(17px,1.6vw,19px)}
+.acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.scene{position:relative;max-width:1040px;margin:72px auto 0}
+.win{border-radius:18px 18px 0 0;border:1px solid var(--line);border-bottom:0;background:#fff;box-shadow:0 -10px 80px -30px rgba(97,13,171,.25),0 30px 80px -40px rgba(21,15,41,.35);overflow:hidden}
+.wtop{display:flex;align-items:center;gap:7px;padding:13px 18px;border-bottom:1px solid var(--line);font-size:12px;color:var(--mute);font-weight:500}
+.wtop i{width:10px;height:10px;border-radius:50%;background:#E6E3EC}
+.wtop span{margin-left:10px}
+.win img{width:100%;height:auto;aspect-ratio:960/526}
+.lab{position:absolute;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:14px 18px;text-align:left;font-size:13.5px;font-weight:600;line-height:1.35;box-shadow:0 20px 40px -22px rgba(21,15,41,.4);animation:fl 6s ease-in-out infinite}
+.lab b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none;background:var(--navy)}
+.lab svg{width:16px;height:16px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lab.l{left:-54px;top:34%}.lab.r{right:-48px;top:60%;animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-8px)}}
+@media(max-width:1180px){.lab.l{left:12px;top:auto;bottom:24px}.lab.r{right:12px;top:22%}}
+@media(max-width:640px){.lab{display:none}.acts .btn{flex:1 1 100%}.scene{margin-top:52px}}
+</style>
+<section class="hero" id="inicio">
+<div class="rings"></div><div class="rings r2"></div>
+<div class="pw" style="position:relative">
+<span class="eyebrow">Banco de Talentos Connectabil</span>
+<h1>O profissional contábil certo, <span>em poucos cliques</span><span class="dot">.</span></h1>
+<p class="sub">Busque, filtre e avalie talentos com inteligência e autonomia.</p>
+<div class="acts">
+<a class="btn b-dark" href="#planos">Ver os planos <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn b-green" href="https://wa.me/5511961381052?text=Ol%C3%A1!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Banco%20de%20Talentos." target="_blank" rel="noopener">Agendar uma demo</a>
+<a class="btn b-line" href="https://wa.me/5511961381052?text=Ol%C3%A1!%20Quero%20falar%20com%20um%20especialista%20sobre%20o%20Banco%20de%20Talentos." target="_blank" rel="noopener">Falar com especialista</a>
+</div>
+<div class="scene">
+<div class="win"><div class="wtop"><i></i><i></i><i></i><span>Connectabil · Banco de Talentos</span></div>
+<img src="tela-talentos.webp" alt="Tela real do Banco de Talentos com experiência, competências e formação dos candidatos" width="960" height="526" fetchpriority="high"></div>
+<div class="lab l"><b><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></b><span>Vagas ilimitadas.<br>Base inteira liberada.</span></div>
+<div class="lab r"><b><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/></svg></b><span>Entrevistas feitas<br>pela GlórIA.</span></div>
+</div>
+</div></section>
+
+<style>
+.spec{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;position:relative;z-index:1}
+.spec .pw{display:grid;grid-template-columns:1.3fr repeat(4,1fr);align-items:center;min-height:104px}
+.spec p{font-size:13.5px;color:var(--mute);font-weight:500;line-height:1.4}
+.spec .pw>div{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:15px;height:100%;border-left:1px solid var(--line)}
+.spec .pw>div:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green)}
+@media(max-width:760px){.spec .pw{grid-template-columns:1fr 1fr;padding:0}.spec p{grid-column:1/-1;padding:18px 20px;border-bottom:1px solid var(--line);text-align:center}.spec .pw>div{min-height:64px}.spec .pw>div:nth-of-type(odd){border-left:0}.spec .pw>div:nth-of-type(n+3){border-top:1px solid var(--line)}}
+</style>
+<div class="spec"><div class="pw"><p>Especialidades que fazem<br>parte do seu dia a dia.</p><div>Contábil</div><div>Fiscal</div><div>Departamento Pessoal</div><div>Legal</div></div></div>
+
+<style>
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.feat{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#fff;transition:transform .35s,box-shadow .35s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 30px 60px -34px rgba(21,15,41,.3)}
+.feat figure{aspect-ratio:16/10;overflow:hidden;background:var(--soft);border-bottom:1px solid var(--line)}
+.feat figure img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .6s}
+.feat:hover figure img{transform:scale(1.04)}
+.feat .t{padding:26px 26px 30px}
+.feat h3{font-size:19px;font-weight:700;letter-spacing:-.4px;margin-bottom:8px}
+.feat p{color:var(--mute);font-size:15px}
+@media(max-width:900px){.feats{grid-template-columns:1fr;max-width:560px;margin:0 auto}}
+</style>
+<section class="sec" id="plataforma"><div class="pw">
+<div class="head"><span class="eyebrow">Menos busca. Mais conexão.</span><h2>Mais do que uma pilha de currículos<span class="dot">.</span></h2><p class="sub">Do primeiro filtro à escolha de quem vai fazer parte do time.</p></div>
+<div class="feats">
+<article class="feat"><figure><img src="tela-busca.webp" alt="Busca booleana no Banco de Talentos" loading="lazy" width="960" height="526"></figure><div class="t"><h3>Uma busca que entende sua vaga</h3><p>Combine E, OU, NÃO e frases exatas.</p></div></article>
+<article class="feat"><figure><img src="tela-filtros.webp" alt="Filtros de sistemas, CRC e entrevista GlórIA" loading="lazy" width="960" height="526"></figure><div class="t"><h3>Filtros da rotina contábil</h3><p>Sistemas, CRC ativo, área e localização.</p></div></article>
+<article class="feat"><figure><img src="tela-gloria.webp" alt="Parecer da GlórIA no perfil do candidato" loading="lazy" width="960" height="526"></figure><div class="t"><h3>Inteligência para decidir</h3><p>Entrevista, avaliação técnica e fit cultural no perfil.</p></div></article>
+</div>
+</div></section>
+
+<style>
+.tour{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.tour .rings{width:1100px;height:1100px;left:50%;top:-640px;transform:translateX(-50%)}
+.tour .eyebrow{color:var(--green)}.tour .sub{color:rgba(255,255,255,.62)}
+.tgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:stretch}
+.player{position:relative;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 40px 100px -40px rgba(0,0,0,.8);border:1px solid rgba(255,255,255,.08);cursor:pointer}
+.player video{width:100%;aspect-ratio:16/9;object-fit:cover}
+.pbar{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 14px;background:linear-gradient(transparent,rgba(21,15,41,.78));display:flex;align-items:center;gap:14px;opacity:0;transition:opacity .3s}
+.player:hover .pbar,.player.paused .pbar,.player:focus-within .pbar{opacity:1}
+.pbar button{width:40px;height:40px;border-radius:50%;border:0;background:#fff;display:grid;place-items:center;cursor:pointer;flex:none}
+.pbar button svg{width:15px;height:15px;fill:var(--navy)}
+.track{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.22);position:relative;cursor:pointer}
+.track i{position:absolute;inset:0 auto 0 0;width:0;background:var(--green);border-radius:4px}
+.ptime{font-size:12.5px;font-weight:600;color:rgba(255,255,255,.85);font-variant-numeric:tabular-nums;white-space:nowrap}
+.big{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.95);border:0;display:grid;place-items:center;cursor:pointer;transition:transform .3s,opacity .3s;box-shadow:0 0 0 12px rgba(255,255,255,.15)}
+.big svg{width:26px;height:26px;fill:var(--navy);margin-left:4px}
+.player:not(.paused) .big{opacity:0;transform:scale(.8);pointer-events:none}
+.chap{list-style:none;display:flex;flex-direction:column;gap:4px;max-height:100%;overflow:auto}
+.chap button{width:100%;text-align:left;font:inherit;color:rgba(255,255,255,.55);background:transparent;border:1px solid transparent;border-radius:14px;padding:12px 14px;cursor:pointer;display:grid;grid-template-columns:28px 1fr;gap:4px 10px;align-items:center;transition:background .25s,color .25s}
+.chap button:hover{color:#fff;background:rgba(255,255,255,.04)}
+.chap span{font-size:11.5px;font-weight:700;color:rgba(255,255,255,.35);font-variant-numeric:tabular-nums}
+.chap b{font-size:14px;font-weight:600;line-height:1.3}
+.chap em{grid-column:2;height:2px;border-radius:2px;background:rgba(255,255,255,.1);overflow:hidden;display:none}
+.chap em i{display:block;height:100%;width:0;background:var(--green)}
+.chap .on button{color:#fff;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.08)}
+.chap .on span{color:var(--green)}.chap .on em{display:block}
+.tnote{position:relative;font-size:12.5px;color:rgba(255,255,255,.45);margin-top:18px}
+@media(max-width:960px){.tgrid{grid-template-columns:1fr}.chap{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.chap li{flex:0 0 210px;scroll-snap-align:start}}
+</style>
+<section class="sec tour" id="tour"><div class="rings lt"></div><div class="pw">
+<div class="head c" style="position:relative"><span class="eyebrow">Tour da plataforma</span><h2>Veja por dentro, em 55 segundos<span class="dot">.</span></h2><p class="sub">Escolha um capítulo ou assista do início.</p></div>
+<div class="tgrid">
+<div class="player paused" id="pl">
+<video id="vd" src="tour.mp4" poster="tour-poster.jpg" muted playsinline preload="metadata" aria-label="Tour em vídeo do Banco de Talentos"></video>
+<button class="big" id="bg" aria-label="Assistir ao tour"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></button>
+<div class="pbar"><button id="pp" aria-label="Reproduzir ou pausar"><svg viewBox="0 0 24 24" id="ppi"><path d="M7 4v16l13-8z"/></svg></button><div class="track" id="tr"><i id="tf"></i></div><span class="ptime" id="tm">0:00 / 0:55</span><button id="fs" aria-label="Tela cheia"><svg viewBox="0 0 24 24"><path d="M4 9V4h5v2H6v3zm11-5h5v5h-2V6h-3zM6 15v3h3v2H4v-5zm12 0h2v5h-5v-2h3z"/></svg></button></div>
+</div>
+<ol class="chap" id="ch"></ol>
+</div>
+<p class="tnote">Telas reais da plataforma. Dados pessoais dos talentos ocultados.</p>
+</div></section>
+
+<style>
+.unl .pw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.unl .head{margin:0}
+.ulist{display:grid;gap:0;border-top:1px solid var(--line)}
+.ulist div{display:grid;grid-template-columns:52px 1fr;gap:4px 18px;padding:26px 0;border-bottom:1px solid var(--line)}
+.ulist b{font-size:13px;font-weight:700;color:var(--green);padding-top:3px}
+.ulist h3{font-size:20px;font-weight:700;letter-spacing:-.4px}
+.ulist p{grid-column:2;color:var(--mute);font-size:15px}
+@media(max-width:900px){.unl .pw{grid-template-columns:1fr;gap:40px}}
+</style>
+<section class="sec unl" id="ilimitado"><div class="pw">
+<div class="head"><span class="eyebrow">Acesso ilimitado</span><h2>Sem limite de vagas. Sem letras miúdas<span class="dot">.</span></h2><p class="sub">Você contrata no ritmo do seu escritório, sem se preocupar com consumo.</p></div>
+<div class="ulist">
+<div><b>∞</b><h3>Vagas ilimitadas</h3><p>Abra quantas vagas precisar.</p></div>
+<div><b>100%</b><h3>Acesso total à base</h3><p>Sem pagar para desbloquear currículos.</p></div>
+<div><b>R$ 0</b><h3>Nenhum crédito adicional</h3><p>Sem pacotes extras nem surpresa na fatura.</p></div>
+</div>
+</div></section>
+
+<style>
+.glo{background:var(--soft);position:relative;overflow:hidden}
+.glo .rings{width:560px;height:560px;right:-200px;bottom:-260px}
+.glo .pw{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.glo .head{margin:0}
+.gl{list-style:none;display:grid;gap:14px;margin-top:8px}
+.gl li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:15.5px}
+.gl li:before{content:"";width:22px;height:22px;flex:none;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2307C86F' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.ph-w{display:flex;justify-content:center;position:relative}
+.ph-w:before{content:"";position:absolute;width:440px;max-width:120%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(7,200,111,.22),transparent 62%);top:50%;transform:translateY(-50%)}
+.phone{position:relative;width:296px;max-width:100%;border-radius:46px;padding:10px;background:linear-gradient(145deg,#2b2542,#0f0b1d);box-shadow:0 60px 100px -50px rgba(21,15,41,.7),inset 0 0 0 1.5px rgba(255,255,255,.12)}
+.phone:before{content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);width:88px;height:24px;border-radius:14px;background:#0b0816;z-index:3}
+.scr{border-radius:37px;overflow:hidden;height:590px;display:flex;flex-direction:column;background:#EFE9E1}
+.wh{background:#0B6B5F;color:#fff;padding:50px 16px 12px;display:flex;align-items:center;gap:10px}
+.wh .av{width:36px;height:36px;border-radius:50%;overflow:hidden;flex:none;background:#ddd}
+.wh .av img{width:100%;height:100%;object-fit:cover}
+.wh b{display:block;font-size:14px;font-weight:600}.wh small{font-size:11px;opacity:.75}
+.msgs{flex:1;padding:14px 10px;display:flex;flex-direction:column;gap:8px;font-size:12.5px;line-height:1.42}
+.m{max-width:84%;padding:7px 10px 5px;border-radius:10px;background:#fff;box-shadow:0 1px 1px rgba(0,0,0,.06);opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.m.me{align-self:flex-end;background:#DCF8C6}
+.m.in{opacity:1;transform:none}
+.m small{display:block;text-align:right;font-size:9.5px;color:#8a9893}
+.au{display:flex;align-items:center;gap:8px;min-width:176px}
+.au .pl{width:26px;height:26px;border-radius:50%;background:var(--green);flex:none;display:grid;place-items:center}
+.me .au .pl{background:#0B6B5F}
+.au .pl:after{content:"";border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:2px}
+.wv{flex:1;height:22px;display:flex;align-items:center;gap:2px}.wv i{flex:1;border-radius:2px;background:#a7b9b3}
+.au span{font-size:10px;color:#8a9893}
+.sys{align-self:center;background:#fff6cc;color:#5d5a45;font-size:11px;padding:5px 10px;border-radius:8px}
+.wf{background:#F2F0EC;padding:9px 10px;display:flex;gap:8px}
+.wf span{flex:1;background:#fff;border-radius:20px;padding:8px 12px;font-size:12px;color:#a3a3a3}
+.wf i{width:34px;height:34px;border-radius:50%;background:#0B6B5F;flex:none}
+@media(max-width:900px){.glo .pw{grid-template-columns:1fr;gap:56px}}
+</style>
+<section class="sec glo" id="gloria"><div class="rings"></div><div class="pw">
+<div class="head"><span class="eyebrow">GlórIA</span><h2>A GlórIA entrevista. Você decide<span class="dot">.</span></h2><p class="sub" style="margin-bottom:28px">Entrevistas por áudio no WhatsApp, sem aplicativo. O parecer chega direto no perfil do talento.</p>
+<ul class="gl"><li>Testes técnicos por área</li><li>Fit cultural e detecção de respostas feitas por IA</li><li>Relatório com recomendação por candidato</li></ul></div>
+<div class="ph-w"><div class="phone" aria-label="Ilustração de entrevista da GlórIA pelo WhatsApp"><div class="scr">
+<div class="wh"><div class="av"><img src="gloria-avatar.jpg" alt="Foto de perfil da GlórIA"></div><div><b>GlórIA · Connectabil</b><small>online</small></div></div>
+<div class="msgs" id="msgs">
+<div class="sys m">Entrevista · Analista Fiscal</div>
+<div class="m">Olá, Mariana! Sou a GlórIA. Vamos começar? Pode responder por áudio.<small>09:02</small></div>
+<div class="m me"><div class="au"><span class="pl"></span><div class="wv"></div><span>0:42</span></div><small>09:03 ✓✓</small></div>
+<div class="m">Como você conduz o fechamento da EFD-Contribuições?<small>09:03</small></div>
+<div class="m me"><div class="au"><span class="pl"></span><div class="wv"></div><span>1:37</span></div><small>09:06 ✓✓</small></div>
+<div class="m">Obrigada! Sua entrevista foi concluída.<small>09:06</small></div>
+</div>
+<div class="wf"><span>Mensagem</span><i></i></div>
+</div></div></div>
+</div></section>
+
+<style>
+.proof{text-align:center}
+.pnums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:8px}
+.pnums div{padding:44px 20px;border-left:1px solid var(--line)}.pnums div:first-child{border-left:0}
+.pnums b{display:block;font-size:clamp(40px,5vw,60px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.pnums b i{font-style:normal;color:var(--green)}
+.pnums small{display:block;margin-top:10px;color:var(--mute);font-size:14.5px}
+@media(max-width:700px){.pnums{grid-template-columns:1fr}.pnums div{border-left:0;border-top:1px solid var(--line);padding:32px 20px}.pnums div:first-child{border-top:0}}
+</style>
+<section class="sec proof" id="resultados"><div class="pw">
+<div class="head c"><span class="eyebrow">Quem usa, aprova</span><h2>Contratações mais rápidas e mais assertivas<span class="dot">.</span></h2></div>
+<div class="pnums">
+<div><b>84<i>%</i></b><small>de NPS</small></div>
+<div><b><i>+</i>1.000</b><small>escritórios atendidos todo ano</small></div>
+<div><b><i>+</i>290 mil</b><small>profissionais na base</small></div>
+</div>
+</div></section>
+
+<style>
+.plans{background:var(--soft)}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--line);border-radius:24px;padding:34px 30px;display:flex;flex-direction:column}
+.plan.hl{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 40px 80px -40px rgba(21,15,41,.6)}
+.ptag{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--purple)}
+.plan.hl .ptag{color:var(--green)}
+.plan h3{font-size:23px;font-weight:700;letter-spacing:-.5px;margin:12px 0 8px}
+.plan>p{color:var(--mute);font-size:15px}.plan.hl>p{color:rgba(255,255,255,.65)}
+.pp{font-size:15px;font-weight:600;margin:24px 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.plan.hl .pp{border-color:rgba(255,255,255,.12)}
+.plan ul{list-style:none;display:grid;gap:11px;margin-bottom:30px}
+.plan li{display:flex;gap:10px;font-size:14.5px;align-items:flex-start}
+.plan li:before{content:"";width:16px;height:16px;flex:none;margin-top:3px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2307C86F' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/contain no-repeat}
+.plan .btn{margin-top:auto}
+.plan.hl .b-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.pnote{text-align:center;font-size:13px;color:var(--mute);margin-top:26px}
+@media(max-width:960px){.pg{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+</style>
+<section class="sec plans" id="planos"><div class="pw">
+<div class="head c"><span class="eyebrow">Planos</span><h2>A autonomia que você precisa. O apoio que faz a diferença<span class="dot">.</span></h2></div>
+<div class="pg">
+<article class="plan"><span class="ptag">Sua equipe no comando</span><h3>Ilimitado</h3><p>Para quem já tem RH interno.</p><div class="pp">Sob consulta</div>
+<ul><li>Vagas ilimitadas</li><li>Acesso total à base</li><li>Busca booleana e filtros</li><li>Até 50 usuários</li></ul>
+<button class="btn b-line" data-plan="Ilimitado">Conhecer este plano</button></article>
+<article class="plan hl"><span class="ptag">Tecnologia + desenvolvimento</span><h3>Ilimitado + GlórIA + Educação</h3><p>A GlórIA entrevistando por você.</p><div class="pp">Sob consulta</div>
+<ul><li>Tudo do Ilimitado</li><li>Entrevistas da GlórIA no WhatsApp</li><li>Testes técnicos e fit cultural</li><li>Educação para o seu time</li></ul>
+<button class="btn b-green" data-plan="Ilimitado + GlórIA + Educação">Conhecer este plano</button></article>
+<article class="plan"><span class="ptag">Tecnologia + especialistas</span><h3>Híbrido + GlórIA + Edu</h3><p>Plataforma com assessoria quando precisar.</p><div class="pp">Sob consulta</div>
+<ul><li>Tudo do plano anterior</li><li>Vagas com assessoria de R&amp;S</li><li>Especialistas Connectabil</li></ul>
+<button class="btn b-line" data-plan="Híbrido + GlórIA + Edu">Conhecer este plano</button></article>
+</div>
+<p class="pnote">Exclusivo para empresas contratantes. Não se destina a empresas de recrutamento e seleção.</p>
+</div></section>
+
+<style>
+.ct .pw{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:start}
+.ct .head{margin-bottom:32px}
+.clinks{display:grid;gap:10px}
+.clinks a,.clinks span{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-weight:600}
+.clinks small{color:var(--mute);font-weight:500;font-size:13px}
+form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3.4vw,38px);display:grid;grid-template-columns:1fr 1fr;gap:18px;box-shadow:0 30px 70px -45px rgba(21,15,41,.35)}
+.f{display:grid;gap:7px}.f.w{grid-column:1/-1}
+.f label{font-size:13px;font-weight:600;color:var(--ink2)}
+.f input,.f select{font:inherit;font-size:16px;color:var(--navy);border:1px solid #DCD9E5;border-radius:12px;padding:0 14px;height:50px;background:#fff;width:100%;transition:border-color .2s}
+.f input:focus,.f select:focus{border-color:var(--navy);outline:none}
+.cons{grid-column:1/-1;display:flex;gap:10px;font-size:13px;color:var(--mute);align-items:flex-start}
+.cons input{width:18px;height:18px;margin-top:2px;accent-color:var(--green);flex:none}
+form .btn{grid-column:1/-1;width:100%}
+.fnote{grid-column:1/-1;font-size:12.5px;color:var(--mute);text-align:center}
+.done{grid-column:1/-1;display:none;background:rgba(7,200,111,.08);border-radius:14px;padding:16px;text-align:center;font-size:14px}
+.done a{font-weight:700;text-decoration:underline}
+@media(max-width:900px){.ct .pw{grid-template-columns:1fr;gap:40px}}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+</style>
+<section class="sec ct" id="contato"><div class="pw">
+<div><div class="head"><span class="eyebrow">Vamos conectar?</span><h2>Conte o seu momento<span class="dot">.</span></h2><p class="sub">Um especialista indica o plano certo para o seu escritório.</p></div>
+<div class="clinks"><a href="https://wa.me/5511961381052?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Banco%20de%20Talentos%20Connectabil." target="_blank" rel="noopener">(11) 96138-1052 <small>WhatsApp</small></a><span>contato@connectabil.com <small>E-mail</small></span></div></div>
+<form id="lead" novalidate>
+<div class="f"><label for="nm">Seu nome</label><input id="nm" name="name" autocomplete="name" placeholder="Nome e sobrenome" required maxlength="120"></div>
+<div class="f"><label for="em">E-mail profissional</label><input id="em" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required maxlength="180"></div>
+<div class="f"><label for="co">Empresa</label><input id="co" name="company" autocomplete="organization" placeholder="Nome do seu escritório" required maxlength="150"></div>
+<div class="f"><label for="ro">Seu cargo</label><select id="ro" name="role" required><option value="" disabled selected>Selecione</option><option>Sócio(a) / Proprietário(a)</option><option>Gestor(a)</option><option>Recursos Humanos</option><option>Outro</option></select></div>
+<div class="f w"><label for="hi">Quantos profissionais pretende contratar nos próximos 3 meses?</label><select id="hi" name="hiring" required><option value="" disabled selected>Selecione seu momento</option><option>1 profissional</option><option>2 a 5 profissionais</option><option>6 ou mais profissionais</option><option>Estou conhecendo as opções</option></select></div>
+<div class="f w"><label for="pl2">Plano de interesse</label><select id="pl2" name="plan"><option>Quero uma recomendação</option><option>Ilimitado</option><option>Ilimitado + GlórIA + Educação</option><option>Híbrido + GlórIA + Edu</option></select></div>
+<label class="cons"><input type="checkbox" id="ok" required>Autorizo o uso das informações acima para contato comercial da Connectabil sobre o Banco de Talentos.</label>
+<button class="btn b-dark" type="submit">Conversar com um especialista <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<div class="done" id="done">Tudo certo. <a id="dl" href="#" target="_blank" rel="noopener">Abrir conversa no WhatsApp</a></div>
+<p class="fnote" id="fn">Sua mensagem será aberta no WhatsApp para você enviar.</p>
+</form>
+</div></section>
+
+<style>
+.faq{max-width:800px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-size:17px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:24px;font-weight:400;color:var(--mute);transition:transform .3s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{color:var(--mute);padding:0 40px 24px 0}
+</style>
+<section class="sec" id="duvidas" style="padding-top:0"><div class="pw faq">
+<div class="head c"><span class="eyebrow">Tudo às claras</span><h2>Antes da nossa conversa<span class="dot">.</span></h2></div>
+<details><summary>Para quem é o Banco de Talentos?</summary><p>Escritórios contábeis e empresas que conduzem seus próprios processos seletivos. Não se destina a empresas de recrutamento e seleção.</p></details>
+<details><summary>Existe limite de vagas ou de buscas?</summary><p>Não. Todos os planos têm vagas ilimitadas e acesso total à base, sem créditos adicionais.</p></details>
+<details><summary>Quais áreas encontro na plataforma?</summary><p>Contábil, Fiscal, Departamento Pessoal e Legal, com filtros por sistema, CRC e localização.</p></details>
+<details><summary>Como a GlórIA ajuda?</summary><p>Ela entrevista por áudio no WhatsApp, aplica testes técnicos e entrega um parecer por candidato.</p></details>
+<details><summary>Como conheço os valores?</summary><p>Preencha o formulário. Nossa equipe apresenta os valores e indica o plano ideal.</p></details>
+</div></section>
+
+<style>
+.foot{background:var(--navy);color:rgba(255,255,255,.6);position:relative;overflow:hidden}
+.foot .rings{width:520px;height:520px;left:-220px;top:-120px}
+.fcta{position:relative;padding:clamp(72px,9vw,120px) 0 64px;text-align:center;border-bottom:1px solid rgba(255,255,255,.08)}
+.fcta h2{color:#fff;margin:14px auto 32px;max-width:720px}
+.fcta .eyebrow{color:var(--green)}
+.fcta .b-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
+.fbot{position:relative;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:30px 0 100px;font-size:13.5px}
+.fbot img{height:20px;width:auto}
+.fbot p:nth-child(2){color:#fff;font-weight:600}
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(21,15,41,.5);transition:transform .25s}
+.wa:hover{transform:scale(1.06)}
+.wa svg{width:28px;height:28px;fill:#fff}
+</style>
+<footer class="foot"><div class="rings lt"></div><div class="pw">
+<div class="fcta"><span class="eyebrow">Sua próxima contratação começa aqui</span><h2>Veja o Banco de Talentos com uma vaga real sua<span class="dot">.</span></h2>
+<div class="acts"><a class="btn b-green" href="https://wa.me/5511961381052?text=Ol%C3%A1!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Banco%20de%20Talentos." target="_blank" rel="noopener">Agendar uma demo</a><a class="btn b-line" href="https://wa.me/5511961381052?text=Ol%C3%A1!%20Quero%20falar%20com%20um%20especialista%20sobre%20o%20Banco%20de%20Talentos." target="_blank" rel="noopener">Falar com especialista</a><a class="btn b-line" href="#planos">Ver os planos</a></div></div>
+<div class="fbot"><a href="#inicio" aria-label="Voltar ao início"><img src="logo-white.png" alt="Connectabil" width="148" height="20" loading="lazy"></a><p>Pessoas certas. Conexões que transformam.</p><p>© 2026 Connectabil</p></div>
+</div></footer>
+<a class="wa" href="https://wa.me/5511961381052?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Banco%20de%20Talentos%20Connectabil." target="_blank" rel="noopener" aria-label="Falar com a Connectabil no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.8-4.3-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script>
+{
+  const hdr=document.getElementById('hdr');
+  addEventListener('scroll',()=>hdr.classList.toggle('s',scrollY>10),{passive:true});
+
+  /* Tour com capítulos */
+  const chapters=[[0,'Abertura'],[3.5,'Talentos prontos para a sua vaga'],[11.5,'Busca booleana: E, OU, NÃO'],[19.5,'Filtros feitos para a contabilidade'],[26.5,'Talentos perto do seu escritório'],[31.5,'A GlórIA já entrevistou por você'],[39.5,'Fit cultural e entrevistas no perfil'],[45.5,'Do banco direto para a sua vaga']];
+  const v=document.getElementById('vd'),pl=document.getElementById('pl'),ch=document.getElementById('ch');
+  const fmt=s=>{s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+  ch.innerHTML=chapters.map((c,i)=>'<li><button data-i="'+i+'"><span>'+fmt(c[0])+'</span><b>'+c[1]+'</b><em><i></i></em></button></li>').join('');
+  const items=[...ch.children];
+  const dur=()=>v.duration||55;
+  const play=()=>{const p=v.play();if(p&&p.catch)p.catch(()=>{})};
+  const toggle=()=>v.paused?play():v.pause();
+  const setIcon=()=>{pl.classList.toggle('paused',v.paused);document.getElementById('ppi').innerHTML=v.paused?'<path d="M7 4v16l13-8z"/>':'<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>'};
+  v.addEventListener('play',setIcon);v.addEventListener('pause',setIcon);
+  let cur=-1;
+  v.addEventListener('timeupdate',()=>{
+    const t=v.currentTime,d=dur();
+    document.getElementById('tf').style.width=(t/d*100)+'%';
+    document.getElementById('tm').textContent=fmt(t)+' / '+fmt(d);
+    let k=0;chapters.forEach((c,i)=>{if(t>=c[0])k=i});
+    if(k!==cur){items.forEach((li,i)=>li.classList.toggle('on',i===k));cur=k;if(matchMedia('(max-width:960px)').matches){const li=items[k];ch.scrollTo({left:li.offsetLeft-ch.offsetLeft,behavior:'smooth'})}}
+    const s=chapters[k][0],e=chapters[k+1]?chapters[k+1][0]:d;
+    items[k].querySelector('em i').style.width=Math.min(100,(t-s)/(e-s)*100)+'%';
+  });
+  ch.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;v.currentTime=chapters[+b.dataset.i][0]+.05;play()});
+  document.getElementById('bg').addEventListener('click',e=>{e.stopPropagation();play()});
+  document.getElementById('pp').addEventListener('click',e=>{e.stopPropagation();toggle()});
+  v.addEventListener('click',toggle);
+  document.getElementById('tr').addEventListener('click',e=>{e.stopPropagation();const r=e.currentTarget.getBoundingClientRect();v.currentTime=(e.clientX-r.left)/r.width*dur()});
+  document.getElementById('fs').addEventListener('click',e=>{e.stopPropagation();try{const r=pl.requestFullscreen||pl.webkitRequestFullscreen;r&&Promise.resolve(r.call(pl)).catch(()=>{})}catch(_){}});
+  items[0].classList.add('on');cur=0;
+  /* autoplay mudo quando o tour entra na tela */
+  let auto=false;
+  new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting&&!auto&&!matchMedia('(prefers-reduced-motion:reduce)').matches){auto=true;play()}}),{threshold:.55}).observe(pl);
+
+  /* Conversa da GlórIA */
+  document.querySelectorAll('.wv').forEach((w,k)=>{let h='';for(let i=0;i<26;i++)h+='<i style="height:'+(28+Math.round(68*Math.abs(Math.sin(i*1.7+k*2.1)*Math.cos(i*.55+k))))+'%"></i>';w.innerHTML=h});
+  const ms=[...document.querySelectorAll('#msgs .m')];
+  new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){o.disconnect();ms.forEach((m,i)=>setTimeout(()=>m.classList.add('in'),i*650))}}),{threshold:.4}).observe(document.getElementById('msgs'));
+
+  /* Planos -> formulário */
+  const sel=document.getElementById('pl2');
+  document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>{sel.value=b.dataset.plan;document.getElementById('contato').scrollIntoView({behavior:'smooth'})}));
+
+  /* Formulário -> WhatsApp */
+  const f=document.getElementById('lead');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!f.checkValidity()){f.reportValidity();return}
+    const g=n=>(f.elements[n].value||'').trim();
+    const msg='Olá! Quero conhecer o Banco de Talentos Connectabil.\n\nNome: '+g('name')+'\nE-mail: '+g('email')+'\nEmpresa: '+g('company')+'\nCargo: '+g('role')+'\nContratações (3 meses): '+g('hiring')+'\nPlano de interesse: '+g('plan');
+    const url='https://wa.me/5511961381052?text='+encodeURIComponent(msg);
+    document.getElementById('dl').href=url;
+    document.getElementById('done').style.display='block';
+    document.getElementById('fn').style.display='none';
+    let w=null;try{w=window.open(url,'_blank','noopener')}catch(_){}
+  });
+}
+</script>
+</body></html>
