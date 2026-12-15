@@ -324,6 +324,7 @@ form .btn{grid-column:1/-1;width:100%}
 <div class="f"><label for="ro">Seu cargo</label><select id="ro" name="role" required><option value="" disabled selected>Selecione</option><option>Sócio(a) / Proprietário(a)</option><option>Gestor(a)</option><option>Recursos Humanos</option><option>Outro</option></select></div>
 <div class="f w"><label for="hi">Quantos profissionais pretende contratar nos próximos 3 meses?</label><select id="hi" name="hiring" required><option value="" disabled selected>Selecione seu momento</option><option>1 profissional</option><option>2 a 5 profissionais</option><option>6 ou mais profissionais</option><option>Estou conhecendo as opções</option></select></div>
 <div class="f w"><label for="pl2">Plano de interesse</label><select id="pl2" name="plan"><option>Quero uma recomendação</option><option>Ilimitado</option><option>Ilimitado + GlórIA + Educação</option><option>Híbrido + GlórIA + Edu</option></select></div>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <label class="cons"><input type="checkbox" id="ok" required>Autorizo o uso das informações acima para contato comercial da Connectabil sobre o Banco de Talentos.</label>
 <button class="btn b-dark" type="submit">Conversar com um especialista <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 <div class="done" id="done">Tudo certo. <a id="dl" href="#" target="_blank" rel="noopener">Abrir conversa no WhatsApp</a></div>
@@ -416,7 +417,8 @@ form .btn{grid-column:1/-1;width:100%}
   const sel=document.getElementById('pl2');
   document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>{sel.value=b.dataset.plan;document.getElementById('contato').scrollIntoView({behavior:'smooth'})}));
 
-  /* Formulário -> WhatsApp */
+  /* Formulário -> RD CRM + WhatsApp */
+  const LEAD_API='https://fcttncxbfwkwpzwsrmpn.supabase.co/functions/v1/lead-lp-banco-talentos';
   const f=document.getElementById('lead');
   f.addEventListener('submit',e=>{
     e.preventDefault();
@@ -424,6 +426,13 @@ form .btn{grid-column:1/-1;width:100%}
     const g=n=>(f.elements[n].value||'').trim();
     const msg='Olá! Quero conhecer o Banco de Talentos Connectabil.\n\nNome: '+g('name')+'\nE-mail: '+g('email')+'\nEmpresa: '+g('company')+'\nCargo: '+g('role')+'\nContratações (3 meses): '+g('hiring')+'\nPlano de interesse: '+g('plan');
     const url='https://wa.me/5511961381052?text='+encodeURIComponent(msg);
+    /* Envia o lead para o RD Station CRM (Pré-vendas [Inbound]) via Supabase */
+    try{
+      const q=new URLSearchParams(location.search);
+      const body=JSON.stringify({name:g('name'),email:g('email'),company:g('company'),role:g('role'),hiring:g('hiring'),plan:g('plan'),website:g('website'),
+        utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',utm_term:q.get('utm_term')||'',page:location.href,teste:q.get('teste')==='1'});
+      fetch(LEAD_API,{method:'POST',headers:{'Content-Type':'application/json'},body,keepalive:true}).catch(()=>{});
+    }catch(_){}
     document.getElementById('dl').href=url;
     document.getElementById('done').style.display='block';
     document.getElementById('fn').style.display='none';
