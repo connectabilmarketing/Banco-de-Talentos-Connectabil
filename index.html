@@ -34,6 +34,10 @@ h2 .dot,h1 .dot{color:var(--green)}
 .rings.lt{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%23FFFFFF' stroke-width='1'%3E%3Ccircle cx='100' cy='100' r='99' vector-effect='non-scaling-stroke'/%3E%3Ccircle cx='100' cy='100' r='72' vector-effect='non-scaling-stroke'/%3E%3Ccircle cx='100' cy='100' r='45' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat;opacity:.1}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1314731926429831');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1314731926429831&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
 
@@ -417,6 +421,9 @@ form .btn{grid-column:1/-1;width:100%}
   const sel=document.getElementById('pl2');
   document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>{sel.value=b.dataset.plan;document.getElementById('contato').scrollIntoView({behavior:'smooth'})}));
 
+  /* Meta Pixel: Contact nos botões de WhatsApp */
+  document.querySelectorAll('a[href^="https://wa.me"]').forEach(a=>a.addEventListener('click',()=>{try{window.fbq&&fbq('track','Contact')}catch(_){}}));
+
   /* Formulário -> RD CRM + WhatsApp */
   const LEAD_API='https://fcttncxbfwkwpzwsrmpn.supabase.co/functions/v1/lead-lp-banco-talentos';
   const f=document.getElementById('lead');
@@ -426,6 +433,8 @@ form .btn{grid-column:1/-1;width:100%}
     const g=n=>(f.elements[n].value||'').trim();
     const msg='Olá! Quero conhecer o Banco de Talentos Connectabil.\n\nNome: '+g('name')+'\nE-mail: '+g('email')+'\nEmpresa: '+g('company')+'\nCargo: '+g('role')+'\nContratações (3 meses): '+g('hiring')+'\nPlano de interesse: '+g('plan');
     const url='https://wa.me/5511961381052?text='+encodeURIComponent(msg);
+    /* Meta Pixel: Lead (não dispara em teste=1) */
+    try{if(window.fbq&&new URLSearchParams(location.search).get('teste')!=='1')fbq('track','Lead',{content_name:'LP Banco de Talentos'})}catch(_){}
     /* Envia o lead para o RD Station CRM (Pré-vendas [Inbound]) via Supabase */
     try{
       const q=new URLSearchParams(location.search);
